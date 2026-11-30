@@ -1,0 +1,94 @@
+/* =========================
+   TABLET AND DESKTOP STYLES
+========================= */
+
+@media screen and (min-width: 768px) {
+
+    /* Header */
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 5%;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .navigation {
+        display: block;
+        width: auto;
+    }
+
+    .navigation ul {
+        flex-direction: row;
+        align-items: center;
+        padding-top: 0;
+        gap: 20px;
+    }
+
+    /* Hero Section */
+    .hero {
+        flex-direction: row;
+        align-items: center;
+        padding: 50px 5%;
+        gap: 40px;
+    }
+
+    .hero-content,
+    .hero-image {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .hero-content h2 {
+        font-size: 2.5rem;
+    }
+
+    /* Search Form */
+    #search-form {
+        flex-direction: row;
+    }
+
+    #search-input {
+        flex: 1;
+    }
+
+    /* Categories and Recipe Results */
+    #category-list,
+    #recipe-results,
+    #favorite-recipes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main section:not(.hero) {
+        padding: 40px 5%;
+    }
+}
+
+/* Larger Desktop Screens */
+@media screen and (min-width: 1024px) {
+
+    header {
+        padding: 20px 8%;
+    }
+
+    .hero {
+        padding: 70px 8%;
+    }
+
+    .hero-content h2 {
+        font-size: 3rem;
+    }
+
+    #category-list,
+    #recipe-results,
+    #favorite-recipes {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    main section:not(.hero) {
+        padding: 50px 8%;
+    }
+}

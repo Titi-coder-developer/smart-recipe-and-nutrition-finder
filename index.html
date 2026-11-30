@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Discover delicious recipes and explore their nutritional information with Smart Recipe and Nutrition Finder.">
+    <meta name="author" content="Chinweokwu Clementina Adindu">
+    
+    <title>Smart Recipe and Nutrition Finder</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/smart-recipe-finder-favicon.ico">
+    
+    <!--CSS-->
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/mobile.css">
+    <link rel="stylesheet" href="css/tablet-desktop.css">
+    
+    <!--JS-->
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <!-- Website Logo -->
+                <img src="images/smart-recipe-finder-logo.webp" alt="Smart Recipe Finder logo">
+                <h1>Smart Recipe Finder</h1>
+            </a>
+
+            <button 
+                class="menu-toggle" 
+                id="menu-toggle" 
+                aria-label="Toggle navigation menu" 
+                aria-expanded="false"
+                aria-controls="primary-navigation">
+                ☰
+            </button>
+        </div>
+
+        <!--Navigation-->
+        <nav  id="primary-navigation" class="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#recipes">Recipes</a></li>
+                <li><a href="#favorites">Favorites</a></li>
+                <li><a href="#shopping-list">Shopping List</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Discover Delicious Recipes</h2>
+                <p>Find recipes, explore ingredients, and learn about their nutrition.</p>
+
+                <form id="search-form">
+                    <input type="search" id="search-input" placeholder="Search for a recipe..."
+                        aria-label="Search for a recipe" required>
+                    <button type="submit">Search</button>
+                </form>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/smart-recipe-finder-hero.webp" alt="A colorful selection of healthy meals">
+            </div>
+        </section>
+
+        <section class="categories">
+            <h2>Explore Categories</h2>
+            <div id="category-list">
+                <!-- Recipe category buttons will appear here -->
+            </div>
+        </section>
+
+        <section id="recipes">
+            <h2>Find Your Next Meal</h2>
+            <div id="recipe-results">
+                <p>Search for a recipe to get started.</p>
+            </div>
+        </section>
+
+        <section id="favorites">
+            <h2>My Favorite Recipes</h2>
+            <div id="favorite-recipes">
+                <p>Your saved recipes will appear here.</p>
+            </div>
+        </section>
+
+        <section id="shopping-list">
+            <h2>My Shopping List</h2>
+            <ul id="shopping-items">
+                <li>Your shopping list is empty.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Smart Recipe and Nutrition Finder</p>
+    </footer>
+</body>
+
+</html>

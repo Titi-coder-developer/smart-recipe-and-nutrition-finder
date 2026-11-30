@@ -1,0 +1,183 @@
+/* =========================
+   MOBILE STYLES
+========================= */
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header */
+header {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    font-size: 1.1rem;
+    color: #216b3a;
+}
+
+/* Hamburger Button */
+.menu-toggle {
+    border: none;
+    background: none;
+    font-size: 1.8rem;
+    color: #216b3a;
+    cursor: pointer;
+}
+
+/* Mobile Navigation */
+.navigation {
+    display: none;
+    width: 100%;
+}
+
+.navigation.open {
+    display: block;
+}
+
+.navigation ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 15px;
+}
+
+.navigation a {
+    display: block;
+    padding: 8px;
+    color: #333333;
+}
+
+.navigation a:hover {
+    color: #216b3a;
+}
+
+/* Hero Section */
+.hero {
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.hero-content h2 {
+    color: #216b3a;
+    font-size: 2rem;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+/* Search Form */
+#search-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#search-input {
+    padding: 13px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font: inherit;
+    width: 100%;
+}
+
+#search-form button {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background-color: #216b3a;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}
+
+/* Main Sections */
+main section:not(.hero) {
+    padding: 25px 20px;
+}
+
+main section h2 {
+    color: #216b3a;
+    margin-bottom: 18px;
+}
+
+/* Category and Recipe Containers */
+#category-list,
+#recipe-results,
+#favorite-recipes {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+/* Shopping List */
+#shopping-items {
+    padding-left: 20px;
+}
+
+#shopping-items li {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #183d27;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
