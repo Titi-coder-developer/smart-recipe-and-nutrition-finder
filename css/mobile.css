@@ -60,6 +60,7 @@ header {
 
 /* Hamburger Button */
 .menu-toggle {
+    display: block;
     border: none;
     background: none;
     font-size: 1.8rem;
